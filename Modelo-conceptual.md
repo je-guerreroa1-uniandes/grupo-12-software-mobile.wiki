@@ -18,7 +18,7 @@
 
 
 
-##Infraestructura
+## Infraestructura
 
 Para el desarrollo del proyecto se cuenta con la siguiente infraestructura:
 
