@@ -32,7 +32,7 @@ Los servicios que usará el front son provistos por un API REST que está previa
 |Base de datos           |Postgres   |
 |Framework               |Nest.js    |
 |Lenguaje de programación|Typescript|
-|Repositorio             |https://github.com/MISW-4104-Web/BackVynils|
+|Repositorio             |https://github.com/TheSoftwareDesignLab/BackVynils|
 
 
 
