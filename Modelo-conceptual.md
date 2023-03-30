@@ -1,4 +1,4 @@
-##Modelo conceptual
+## Modelo conceptual
 
 ![ConceptualModel](https://user-images.githubusercontent.com/111666925/228713798-38146578-dc60-46c3-9ecf-5e466f2ec888.png)
 
@@ -17,11 +17,14 @@
 |Track         |Pista musical del álbum|
 
 
+
 ##Infraestructura
 
 Para el desarrollo del proyecto se cuenta con la siguiente infraestructura:
 
-##API REST
+
+
+## API REST
 
 Los servicios que usará el front son provistos por un API REST que está previamente desarrollado. Las herramientas en las cuales está construido son:
 |ELEMENTO                |HERRAMIENTA|
@@ -31,6 +34,8 @@ Los servicios que usará el front son provistos por un API REST que está previa
 |Lenguaje de programación|Typescript|
 |Repositorio             |https://github.com/MISW-4104-Web/BackVynils|
 
-###Documentación del API
+
+
+### Documentación del API
 ![DTO-Model-API](https://user-images.githubusercontent.com/111666925/228716970-7917d523-5305-4315-b152-d4a03afc6f06.png)
 
