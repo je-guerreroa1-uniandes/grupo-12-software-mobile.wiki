@@ -5,6 +5,7 @@
 ----------
 #### Generalidades del proyecto
 - [Enunciado del proyecto](Enunciado-del-proyecto)
+- [Modelo conceptual](Modelo-conceptual)
 - [Visión del proyecto](Visión-del-proyecto)
 - [Requerimientos](Requerimientos)
 ----------
