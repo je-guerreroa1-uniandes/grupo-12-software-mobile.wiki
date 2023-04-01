@@ -1,0 +1,6 @@
+- (i) estrategia de pruebas; 
+- (ii) artefactos de pruebas tales como inventario, scripts, reportes de defectos, etc.; 
+- (iii) enlace a repositorio; 
+- (iv) archivo APK listo para instalar; 
+- (v) README en el repositorio indicando cómo resolver dependencias y cualquier instrucción de “setup” requerido para el código de la app funcione local; y, 
+- (vi) documentos de diseño/arquitectura. El equipo debe usar la wiki del repositorio para manejar todos los documentos organizados por sprint.
