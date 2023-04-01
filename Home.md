@@ -7,4 +7,6 @@
 | John Guerrero            | je.guerreroa1@uniandes.edu.co |
 | David F. Guerrero Vanegas| df.guerrerov1@uniandes.edu.co |
 
+## Sesiones reuniones semanales
 
+> Lunes 7PM
