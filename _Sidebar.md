@@ -10,7 +10,7 @@
 - [Requerimientos](Requerimientos)
 ----------
 ## Historias de usuario
-- [Detalle de las HU](Detalle-de-las-historias-de-usuario)
+- [Listado de historias de usuario](Detalle-de-las-historias-de-usuario)
 ----------
 ## Documentación
 - [Inception](Inception)
@@ -30,5 +30,3 @@
 * [Bad Smells](Bad-Smells)
 
 ----------
-## Glosario
-* [Glosario](Glosario)
