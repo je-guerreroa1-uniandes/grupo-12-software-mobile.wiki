@@ -13,7 +13,7 @@
 - [Detalle de las HU](Detalle-de-las-historias-de-usuario)
 ----------
 ## Documentación
-### [Inception](Inception)
+- [Inception](Inception)
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
