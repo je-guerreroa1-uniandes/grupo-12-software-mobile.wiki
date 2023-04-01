@@ -4,6 +4,8 @@
 | ---- | -------------- | ----------------------------------------------------- | :----: |
 | HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado |   5    |
 
+![Screenshot 2023-03-31 at 9 54 09 PM](https://user-images.githubusercontent.com/98400664/229262997-aec858f5-9038-4dc1-b31e-1158606c0594.png)
+
 ## Tareas comunes
 |                      id                       | Estimación |
 | --------------------------------------------- | ---------- |
