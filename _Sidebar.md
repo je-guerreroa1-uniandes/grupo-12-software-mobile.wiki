@@ -18,13 +18,6 @@
 - [Sprint 2](Sprint-2)
 - [Sprint 3](Sprint-3)
 
-- [Arquitectura del sistema](Arquitectura-del-sistema)
-- - [Arquitectura - inicial](inicial)
-- - [Arquitectura - Sprint 1](sprint1)
-- - [Arquitectura - Sprint2](sprint2)
-- [Documentación para usuarios](Documentación-para-usuarios)
-- [Seguimiento y control](Seguimiento-y-control)
-- Documentación de los servicios
 ----------
 ## Bad Smells
 * [Bad Smells](Bad-Smells)
