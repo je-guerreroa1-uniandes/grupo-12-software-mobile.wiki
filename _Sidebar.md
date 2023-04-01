@@ -8,6 +8,7 @@
 - [Modelo conceptual](Modelo-conceptual)
 - [Visión del proyecto](Visión-del-proyecto)
 - [Requerimientos](Requerimientos)
+- [Prototipo UX/UI](Prototipo-UX-UI)
 ----------
 ## Historias de usuario
 - [Listado de historias de usuario](Detalle-de-las-historias-de-usuario)
