@@ -8,6 +8,3 @@
 | David F. Guerrero Vanegas| df.guerrerov1@uniandes.edu.co |
 
 
-#### Acuerdos
-
-
