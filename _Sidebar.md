@@ -12,6 +12,7 @@
 ## Historias de usuario
 - [Listado de historias de usuario](Detalle-de-las-historias-de-usuario)
 - [Historia base - Sprint 1](HU-Base-Tareas-comunes)
+- [Estimación HU](Estimacion-HU)
 ----------
 ## Documentación
 - [Inception](Inception)
