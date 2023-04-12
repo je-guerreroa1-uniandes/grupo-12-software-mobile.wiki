@@ -1,7 +1,7 @@
 # Menú
 ----------
 - [Home](home)
-- [Acuerdos de equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/d_baezr_uniandes_edu_co/EepNIewHfmBFgtoRHsEhM6EBLKLHsucv0agmS1aQhK8ntA?e=qn2ZL3)
+- [Acuerdos de equipo](acuerdos-equipo)
 ----------
 ## Generalidades del proyecto
 - [Enunciado del proyecto](Enunciado-del-proyecto)
