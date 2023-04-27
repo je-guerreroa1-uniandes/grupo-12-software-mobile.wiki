@@ -1,4 +1,4 @@
-1. Estrategia de pruebas.
+1. [Estrategia de pruebas.](Pruebas-exploratorias-Sprint-1)
 
 2. Artefactos de pruebas tales como inventario, scripts, reportes de defectos, etc.
 
