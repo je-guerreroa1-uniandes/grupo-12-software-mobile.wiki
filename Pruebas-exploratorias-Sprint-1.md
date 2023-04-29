@@ -1,11 +1,10 @@
 ## PRUEBAS EXPLORATORIAS								
 | | |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Aplicación bajo pruebas (APB) |                                           Vinyls                                           |
-|      Versión/Hash commit      |                                 <Versión y hash del commit en el repo>                                 |
-|      Ambiente de pruebas      |     En el caso de una app web: < browser, versión, configuración de máquina y viewport inicial> \n     |
-|                               |               En el caso de una app móvil: <sistema operativo y versión, dispositivo> \n               |
-|                               | En el caso de una app de escritorio <sistema operativo y versión, especifiaciones máquina, resolución> |
+| Aplicación bajo pruebas (APB) | Vinyls|
+|      Versión/Hash commit      |Versión 1.0 |
+|      Ambiente de pruebas      |Pixel 6 Pro API 22|
+
 
 ## Escenarios de pruebas ejecutados
 
