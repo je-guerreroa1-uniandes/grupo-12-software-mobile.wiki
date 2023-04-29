@@ -19,7 +19,7 @@
 |HU03|27/04/2023|Daniela Báez Rincón|Consultar el listado de artistas|Funcional|Positivo|Visualizar los artistas como listado.|[Video](https://user-images.githubusercontent.com/111321588/234756568-6be5dd10-2eec-4f04-bc36-b3d7d8d2f159.mp4)|Ninguno|
 |HU03|27/04/2023|Daniela Báez Rincón|Consultar el listado de artistas|Funcional|Positivo|Visualizar el nombre del artista.|[Video](https://user-images.githubusercontent.com/111321588/234756439-849e5923-98cc-4a54-ad6b-95f6940f71f1.mp4)|Ninguno|
 |HU07|29/04/2023|David Fernando Guerrero Vanegas|Crear un álbum|Funcional|Positivo|Visualizar el formulario para la creación del álbum|[Video](https://user-images.githubusercontent.com/111321588/235279726-3982b8b0-cc63-417d-b7dd-0e56a01f742d.mp4)|Ninguno|
-|HU11|29/04/2023|Paola Forero|Agregar álbum a coleccionista|Funcional|Positivo|Agregar un albúm a coleccionista.|[Video]()|Ninguno|
+|HU11|29/04/2023|Paola Forero|Agregar álbum a coleccionista|Funcional|Positivo|Agregar un albúm a coleccionista.|[Video](https://user-images.githubusercontent.com/111321588/235280731-41366274-4754-468a-8a96-093bd51b1e63.mp4)|Ninguno|
 |HU12|29/04/2023|David Fernando Guerrero Vanegas|Agregar músicos a una banda|Funcional|Positivo|Agregar músicos a una banda.|[Video](https://user-images.githubusercontent.com/111321588/235280023-5b118361-dc72-4ea4-8a9e-6ef7854738b8.mp4)|Ninguno|
 |HU13|27/04/2023|Daniela Báez Rincón|Crear premios|Funcional|Positivo|Visualizar el formulario para la creación del premio.|[Video](https://user-images.githubusercontent.com/111321588/234757320-570fc170-8f5d-4dc1-9145-c35f974cf8aa.mp4)|Ninguno|
-|HU14|28/04/2023|John Guerrero|Agregar un premio a un artista|Funcional|Positivo|Agregar un premio a un artista.|[Video]()|| 
+|HU14|28/04/2023|John Guerrero|Agregar un premio a un artista|Funcional|Positivo|Agregar un premio a un artista.|[Video](https://user-images.githubusercontent.com/111321588/235280824-7b9a9f42-3134-43a7-be75-c17736a36b7f.mp4)|Ninguno| 
