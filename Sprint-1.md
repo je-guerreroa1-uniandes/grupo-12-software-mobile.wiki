@@ -14,6 +14,12 @@
 # Diagrama de clases
 ![image](https://user-images.githubusercontent.com/111321588/235356024-7e377f49-ab95-4920-aa84-627dfa80b23b.png)
 
+# Arquitectura
+![image](https://user-images.githubusercontent.com/111321588/235365255-385e32c3-c3e3-4da4-99a6-f1ec0086c676.png)
+![image](https://user-images.githubusercontent.com/111321588/235365270-7a5ce144-7e25-479b-9d14-e2be1c4f6edd.png)
+
+
+
 
 
 
