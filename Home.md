@@ -10,3 +10,7 @@
 ## Sesiones reuniones semanales
 
 > Lunes 7PM
+
+## APKs
+
+* [1.0.0](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/blob/develop/BuildBundles/1.0.0/app-debug.apk)
