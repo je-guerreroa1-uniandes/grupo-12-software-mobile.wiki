@@ -29,6 +29,10 @@ https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/wiki/Sprint-1
 
 ### 2.2 Objetivos
 
+Con el objetivo de ejecutar la estrategia se realizaran pruebas de extremo a extremo para validar el funcionamiento correcto de la implementación de las historias de usuarios para el primer sprint en la aplicación Vynils por medio de integración continua y el uso de pruebas de unidad, integración.
+
+1. Realizar pruebas de unidad en la aplicación Vynils para validar el despliegue de las historias de usuario correspondientes para el sprint.
+2. Ejecutar y documentar pruebas de extremo a extremo manuales de acuerdo al listado de funcionalidades presentados
 
 
 
