@@ -23,6 +23,7 @@ Vinyl es una plataforma móvil para la compra e intercambio de música en format
 
 
 ### 1.5. Diagrama de Arquitectura:  
+https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/wiki/Sprint-1
 
 ## 2.Contexto de la estrategia de pruebas
 
