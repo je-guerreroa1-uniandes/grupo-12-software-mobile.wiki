@@ -42,4 +42,12 @@ Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint
 |Daniela Báez Rincón		|Desarrollador Junior Kotlin con conocimiento en pruebas de extremo a extemo en aplicaciones web.	|8h|
 |Paola Forero				|Desarrollador Junior Kotlin con conocimiento en pruebas de extremo a extemo en aplicaciones web.	|8h|
 |John Guerrero				|Desarrollador de moviles con conocimiento en pruebas de extremo a extemo en aplicaciones moviles.	|8h|
-|David F. Guerrero Vanegas	|Desarrollador Junior Kotlin con conocimiento en pruebas de extremo a extemo en aplicaciones web.	|8h|
+|David F. Guerrero Vanegas	|Desarrollador Junior Kotlin con conocimiento en pruebas de extremo a extemo en aplicaciones web.	|8h|..
+
+### 2.3.2. Recursos Computacionales 
+
+|Tipo	    |Caracteristicas|
+|-----------|---------------|
+|Portatil   |	RIZEN 7 5000 SERIES- RAM 24GB - Disco SSD 1TB SO. WINDOWS 10 HOME	|
+|           |                                                                    	| 																	|           |                                                                    	| 
+|           |                                                                    	| 
