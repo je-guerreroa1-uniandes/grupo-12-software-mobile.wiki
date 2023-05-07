@@ -19,3 +19,5 @@ Vinyl es una plataforma móvil para la compra e intercambio de música en format
 |6 |Agregar músicos a una banda |Esta funcionalidad permite al usuario coleccionista agregar músicos a una banda para actualizar su información |
 |7 |Crear premios |Esta funcionalidad permite al usuario coleccionista crear nuevos premios para asociarlos a los artistas |
 |8 |Agregar un premio a un artista |Esta funcionalidad permite al usuario coleccionista agregar un premio a un artista para actualizar su información.|
+
+## 2.Contexto de la estrategia de pruebas 
