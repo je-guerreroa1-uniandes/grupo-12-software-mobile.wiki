@@ -62,3 +62,5 @@ No se realiza contratación de terceros dado que los integrantes del equipo ejec
 |-----|----|-------|--------|
 |Sistema|Funcional|Pruebas de estremo a extremo manuales|1|
 |Sistema|Funcional|Pruebas de estremo a extremo automaticas|2|
+
+## 2.5. Distribución de Esfuerzo 
