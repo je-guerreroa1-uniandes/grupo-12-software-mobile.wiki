@@ -55,3 +55,10 @@ Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint
 ### 2.3.3. Recursos Económicos para la contratación de servicios/personal: 
 
 No se realiza contratación de terceros dado que los integrantes del equipo ejecutaran cada uno de los roles para llevar a cabo el proyecto.
+
+## 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas: 
+
+|NIVEL|TIPO|TÉCNICA|OBJETIVO|
+|-----|----|-------|--------|
+|Sistema|Funcional|Pruebas de estremo a extremo manuales|1|
+|Sistema|Funcional|Pruebas de estremo a extremo automaticas|2|
