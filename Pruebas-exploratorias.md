@@ -51,3 +51,7 @@ Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint
 |Portatil   |	RIZEN 7 5000 SERIES- RAM 24GB - Disco SSD 1TB SO. WINDOWS 10 HOME	|
 |           |                                                                    	| 																	|           |                                                                    	| 
 |           |                                                                    	| 
+
+### 2.3.3. Recursos Económicos para la contratación de servicios/personal: 
+
+No se realiza contratación de terceros dado que los integrantes del equipo ejecutaran cada uno de los roles para llevar a cabo el proyecto.
