@@ -36,6 +36,7 @@ Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint
 |Iteración 3|	15/05/2023	|27/05/2023|
 
 ## 2.3. Presupuesto de pruebas: 
+### 2.3.1. Recursos Humanos
 |Recurso					|Experiencia																						|Disponibilidad|
 |---------------------------|---------------------------------------------------------------------------------------------------|--------------|
 |Daniela Báez Rincón		|Desarrollador Junior Kotlin con conocimiento en pruebas de extremo a extemo en aplicaciones web.	|8h|
