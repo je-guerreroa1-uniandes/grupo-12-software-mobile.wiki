@@ -11,3 +11,11 @@ Vinyl es una plataforma móvil para la compra e intercambio de música en format
 
 |id |Funcionalidad |Descripción|
 |------------|---------|------------|
+|1 |Consultar catálogo de álbumes |Esta funcionalidad  permite navegar el catálogo de los álbumes y elegir los albumes que interesen al usuario. |
+|2 |Consultar la información detallada de un álbum |Esta funcionalidad permite al usuario visitante ver el detalle de un álbum para ampliar la información sobre él.| 
+|3 |Consultar el listado de artistas |Esta funcionalidad permite al usuario usuario visitante ver el listado de artistas para escoger lo que más interesan. |
+|4 |Consultar listado de coleccionistas |Esta funcionalidad permite al usuario visitante consultar el listado de coleccionistas para seleccionar el que más le interese.| 
+|5 |Agregar álbum a coleccionista |Esta funcionalidad permite al usuario coleccionista agregar un álbum para poder venderlo o intercambiarlo.|
+|6 |Agregar músicos a una banda |Esta funcionalidad permite al usuario coleccionista agregar músicos a una banda para actualizar su información |
+|7 |Crear premios |Esta funcionalidad permite al usuario coleccionista crear nuevos premios para asociarlos a los artistas |
+|8 |Agregar un premio a un artista |Esta funcionalidad permite al usuario coleccionista agregar un premio a un artista para actualizar su información.|
