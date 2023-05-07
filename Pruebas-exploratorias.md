@@ -65,11 +65,11 @@ No se realiza contratación de terceros dado que los integrantes del equipo ejec
 
 ## 2.5. Distribución de Esfuerzo 
 
-16 horas cada semana durante dos semanas: 32 horas hombre en total. Cada ingeniero va a realizar las siguientes actividades:
+De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equipo las  ejecutara en el orden propuesto tomando 32 horas del personal en total durante la iteración con duración de dos semanas para cumplir el proeycto. 
 
-|Semana | Duración | Actividad|
-|-- | -- | --|
-|1 | 2h | Definir estrategia de pruebas|
-|1 | 2h | Definir pruebas E2E para las historias de usuario del sprint|
-|2 | 2h | Realizar pruebas E2E para las historias de usuario del sprint|
-|2 | 2h | Analizar los resultados de las pruebas E2E para las historias de usuario del sprint|
+|Semana | Duración | Total horas semanal|Actividad|
+|-- | -- | --|--|
+|1 | 2h |16| Definir estrategia de pruebas|
+|1 | 2h |16| Definir pruebas E2E para las historias de usuario del sprint|
+|2 | 2h |16| Realizar pruebas E2E para las historias de usuario del sprint|
+|2 | 2h |16| Analizar los resultados de las pruebas E2E para las historias de usuario del sprint|
