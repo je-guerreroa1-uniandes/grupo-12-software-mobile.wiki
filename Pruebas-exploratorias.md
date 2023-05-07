@@ -7,8 +7,6 @@
 
 Vinyl es una plataforma móvil para la compra e intercambio de música en formato tradicional como los discos en vinilo nuevo o usados. Con el uso de la plataforma los coleccionistas aficionados y visitantes pueden conocer los vinilos disponibles usando para la búsqueda los filtros de nombre del álbum, del artista, de la casa discográfica o del género. Por cada uno de los vinilos la aplicación muestra, la información de los músicos, las canciones y, para los artistas, los premios que el artista ha recibido. Adicionalmente la aplicación permite al usuario con rol coleccionista comprar, vender o intercambiar álbumes.
 
-1.5.Diagrama de Contexto: 
-Ver diagrama
 ### 1.4. Funcionalidades Core: 
 
 
@@ -22,6 +20,13 @@ Ver diagrama
 |6|Agregar músicos a una banda |Esta funcionalidad permite al usuario coleccionista agregar músicos a una banda para actualizar su información |
 |7|Crear premios |Esta funcionalidad permite al usuario coleccionista crear nuevos premios para asociarlos a los artistas |
 |8|Agregar un premio a un artista |Esta funcionalidad permite al usuario coleccionista agregar un premio a un artista para actualizar su información |
+
+
+### 1.5. Diagrama de Arquitectura:  
+
+## 2.Contexto de la estrategia de pruebas
+
+### 2.2 Objetivos
 
 
 
