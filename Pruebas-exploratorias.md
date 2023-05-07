@@ -27,3 +27,10 @@ Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint
 1. Realizar pruebas de extremo a extremo de la aplicación de manera manual y documentar resultados. 
 
 2. Ejecutar pruebas automáticas sobre la aplicación de acuerdo al listado de funcionalidades core comprometidas para el sprint. 
+
+## Duración de la iteración de pruebas :  
+|Iteración	|Fecha inicio	|Fecha fin |
+|-----------|---------------|----------|
+|Iteración 1|	17/04/2023	|30/04/2023|
+|Iteración 2|	02/05/2023	|14/05/2023|
+|Iteración 3|	15/05/2023	|27/05/2023|
