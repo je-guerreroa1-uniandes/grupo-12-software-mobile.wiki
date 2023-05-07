@@ -21,3 +21,9 @@ Vinyl es una plataforma móvil para la compra e intercambio de música en format
 |8 |Agregar un premio a un artista |Esta funcionalidad permite al usuario coleccionista agregar un premio a un artista para actualizar su información.|
 
 ## 2.Contexto de la estrategia de pruebas 
+## Objetivos:
+Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint se realizará pruebas de extremo a extremo para validar el funcionamiento de la implementación de las historias de usuario comprometidas por medio de integración continua. 
+
+1. Realizar pruebas de extremo a extremo de la aplicación de manera manual y documentar resultados. 
+
+2. Ejecutar pruebas automáticas sobre la aplicación de acuerdo al listado de funcionalidades core comprometidas para el sprint. 
