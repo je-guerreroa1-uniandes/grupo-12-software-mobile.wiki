@@ -1,5 +1,3 @@
-# Estrategia de Pruebas 
-
 ## 1.Aplicación Bajo Pruebas 
 ### 1.1. Nombre Aplicación: Vinyl 
 ### 1.2. Versión: 1.0 
