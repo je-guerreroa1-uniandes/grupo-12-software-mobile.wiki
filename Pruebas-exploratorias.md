@@ -48,8 +48,8 @@ Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint
 
 |Tipo	    |Caracteristicas|
 |-----------|---------------|
-|Portatil   |	RIZEN 7 5000 SERIES- RAM 24GB - Disco SSD 1TB SO. WINDOWS 10 HOME	|
-|           |                                                                    	| 																	|           |                                                                    	| 
+|Portatil   |RIZEN 7 5000 SERIES- RAM 24GB - Disco SSD 1TB SO. WINDOWS 10 HOME	|
+|Desktop    |AMD A6-3650 APU with Radeon(tm) HD Graphics   2.60 GHz - RAM 8 Gb - SSD 512 Mb - S.O. Windows 10 Pro |           
 |           |                                                                    	| 
 
 ### 2.3.3. Recursos Económicos para la contratación de servicios/personal: 
