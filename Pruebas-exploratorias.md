@@ -50,7 +50,8 @@ Con el objetivo de ejecutar la estrategia de pruebas para cada uno de los Sprint
 |-----------|---------------|
 |Portatil   |RIZEN 7 5000 SERIES- RAM 24GB - Disco SSD 1TB SO. WINDOWS 10 HOME	|
 |Desktop    |AMD A6-3650 APU with Radeon(tm) HD Graphics   2.60 GHz - RAM 8 Gb - SSD 512 Mb - S.O. Windows 10 Pro |           
-|Laptop     | ntel(R) Core(TM) i7-10510U CPU @ 1.80GHz   2.30 GHz - RAM 8GB - SO. Windows 11	| 
+|Laptop     |Intel(R) Core(TM) i7-10510U CPU @ 1.80GHz   2.30 GHz - RAM 8GB - SO. Windows 11	| 
+|MacBook Pro|Apple M1 Pro 10 Cores 3.22GHz - RAM 16GB - Disco SSD 1.5TB - MacOS Ventura 13.3.1|
 
 ### 2.3.3. Recursos Económicos para la contratación de servicios/personal: 
 
