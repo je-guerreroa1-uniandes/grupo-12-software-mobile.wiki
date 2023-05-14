@@ -1,5 +1,5 @@
 # Diagrama de contexto
-
+![Diagrama sin título (1)](https://user-images.githubusercontent.com/98714523/235327833-13939798-835f-44fb-8a94-76568fe88db1.jpg)
 
 # Diagrama de clases
 ![Diagramas (1)](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/111321588/5dad2690-d9fb-4bad-9d20-65bae5322923)
