@@ -26,7 +26,7 @@
 - [Sprint 3](Sprint-3)
 
 ----------
-## Bad Smells
-* [Bad Smells](Bad-Smells)
+## Análisis de aplicación
+* [Sonar cloud](Análisis-con-SonarCloud)
 
 ----------
