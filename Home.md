@@ -14,3 +14,5 @@
 ## APKs
 
 * [1.0.0](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/blob/develop/BuildBundles/1.0.0/app-debug.apk)
+* [1.0.1](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/blob/develop/BuildBundles/1.0.1/app-debug.apk)
+* [1.2.0](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/blob/develop/BuildBundles/1.2.0/app-debug.apk)
