@@ -10,6 +10,7 @@
 - [Requerimientos](Requerimientos)
 - [Prototipo UX/UI](Prototipo-UX-UI)
 - [Estrategia de pruebas](Pruebas-exploratorias)
+- [Escenario de pruebas](Resultado-pruebas)
 ----------
 ## Historias de usuario
 - [Listado de historias de usuario](Detalle-de-las-historias-de-usuario)
