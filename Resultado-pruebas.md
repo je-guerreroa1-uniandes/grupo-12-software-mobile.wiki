@@ -10,7 +10,7 @@
 |------------|---------|---------|---------|---------|
 |ESC001|Consultar catálogo de álbumes|Pruebas E2E manuales|Funcional|AP01|
 |ESC002|Consultar la información detallada de un álbum|Pruebas E2E manuales|Funcional|AP01|
-|ESC002|Consultar la información detallada de un álbum|Pruebas E2E manuales|Funcional|AP01|
+|ESC003|Consultar la información detallada de un álbum|Pruebas E2E manuales|Funcional|AP01|
 
 
 
