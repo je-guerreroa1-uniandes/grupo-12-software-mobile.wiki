@@ -6,5 +6,5 @@ Evidencias de las reuniones de la semana:
 * [Semana 4](https://user-images.githubusercontent.com/111321588/234757767-9fc03e44-4132-44c5-81a4-11811df44916.mp4)
 * [Semana 5](https://user-images.githubusercontent.com/111321588/236654799-277df045-7e82-4900-a8d4-d11dda619c39.mp4)
 * [Semana 6](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/111321588/b492978e-7999-42af-bd13-63b35d80d53c)
-* Semana 7
-* Semana 8
+* [Semana 7](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/111321588/4e0b07bf-93ba-4729-9470-fb900dbbbc2d)
+* [Semana 8]()
