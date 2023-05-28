@@ -108,15 +108,16 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 
 |Herramienta     | 
 |----------------|
-|Lint de Android |
+|Sonar           |
 
 Se ejecuto la herramienta de análisis estático del código para revisar las mejorar a realizar. 
 
-|33 |Unased declaration |
+|6 |Code Smell |
 |----|--------------|
 
 
-![Before_MicroOptimizacion](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/9ff10c9f-7381-4565-8fd2-3e1c299b80fa)
+![Before_Sonar](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/08114e63-ede5-4786-bea3-7801e777e965)
+
 
 ## Optimización: Eliminación de recursos no utilizados.
 
