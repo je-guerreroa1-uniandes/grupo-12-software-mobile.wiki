@@ -1,4 +1,4 @@
-### SPRINT 2
+### SPRINT 1
 ![Sprint 1](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/dea991ba-a9c8-4a01-8add-20ddc2b7f2e8)
 
 
