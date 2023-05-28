@@ -102,5 +102,5 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 
 ### Resultado de pruebas
 
-[Resultado de pruebas] (https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/wiki/Resultado-pruebas)
+![**Resultado de pruebas**] (https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/wiki/Resultado-pruebas)
 
