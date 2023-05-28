@@ -104,4 +104,6 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 |[ESC007](ESC007)|HU07 Crear un álbum                                 |Pruebas E2E manuales|Funcional|AP01|
 |[ESC005](ESC005)|HU11 Agregar álbum a coleccionista                  |Pruebas E2E manuales|Funcional|AP01|
 
+### Micro optimizaciones
+
 
