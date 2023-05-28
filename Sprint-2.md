@@ -104,13 +104,28 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 |[ESC007](ESC007)|HU07 Crear un álbum                                 |Pruebas E2E manuales|Funcional|AP01|
 |[ESC005](ESC005)|HU11 Agregar álbum a coleccionista                  |Pruebas E2E manuales|Funcional|AP01|
 
-### Micro optimizaciones
-
-## Optimización: Eliminación de recursos no utilizados.
+### Micro-optimizaciones
 
 |Herramienta     | 
 |----------------|
 |Lint de Android |
+
+## Optimización: Eliminación de recursos no utilizados.
+
+Se ejecuto la herramienta de análisis estático del código para revisar las mejorar a realizar. Se observa 95 
+
+|33 |Unased declaration |
+|----|--------------|
+
+
+![Before_MicroOptimizacion](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/9ff10c9f-7381-4565-8fd2-3e1c299b80fa)
+
+
+
+
+
+
+
 
 
 
