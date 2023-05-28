@@ -9,8 +9,7 @@
 
  **Diagrama de paquetes**
 
-
-
+![Diagrama de paquetes](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/09c2a6a1-d8e2-486d-ab33-a7edd25d7225)
 
 # Estrategía de Pruebas
 
