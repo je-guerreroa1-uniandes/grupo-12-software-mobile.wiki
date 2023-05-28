@@ -100,7 +100,9 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 |------------|---------|
 |AP01|Emulador Pixel 6 API 33 / Intel Core i7 - RAM 16GB - Disco SSD 1TB / Windows 10 Home Single Language 22 H2
 
-### Resultado de pruebas
+### Escenario de Pruebas
 
-[**Resultado de pruebas**] (https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/wiki/Resultado-pruebas)
+|id |Funcionalidad|Técnica|Tipo|Ambiente de pruebas|
+|------------|---------|---------|---------|---------|
+|[ESC008](ESC008)|HU12 Agregar  músicos a una  banda                 |Pruebas E2E manuales|Funcional|AP01|
 
