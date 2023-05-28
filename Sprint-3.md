@@ -11,6 +11,10 @@
 
 ![Diagrama de paquetes](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/09c2a6a1-d8e2-486d-ab33-a7edd25d7225)
 
+
+[Detalle diagrama paquetes](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/files/11584973/DiagramaPaquetes.drawio.html)
+ 
+
 # Estrategía de Pruebas
 
 ## 1.Aplicación Bajo Pruebas 
