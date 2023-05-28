@@ -21,7 +21,7 @@
 ## Documentación
 - [Inception](Inception)
 - [Diseño de UX/UI](https://www.figma.com/file/PWea5shmo9IiNlwS7bsRwX/Vinyls?node-id=68%3A211&t=mt7j2wjpL5JoqZ4v-1)
-- [Retrospectiva Primeroa entrega](Retrospectiva-Primera-Semana)
+- [Retrospectiva Primera entrega](Retrospectiva-Primera-Semana)
 - [Sprint 1](Sprint-1)
 - [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 - [Sprint 2](Sprint-2)
