@@ -121,6 +121,8 @@ Se ejecuto la herramienta de análisis estático del código para revisar las me
 
 ## Optimización: Eliminación de recursos no utilizados.
 
+Se realiza eliminación imports no utilizados. 
+
 
 
 
