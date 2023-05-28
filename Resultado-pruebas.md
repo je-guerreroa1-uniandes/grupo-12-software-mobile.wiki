@@ -13,7 +13,7 @@
 |[ESC003](ESC003)|HU03 Consultar el listado de artistas               |Pruebas E2E automatica|Funcional|AP01|
 |[ESC007](ESC007)|HU07 Crear un álbum                                 |Pruebas E2E manuales|Funcional|AP01|
 |[ESC005](ESC005)|HU11 Agregar álbum a coleccionista                  |Pruebas E2E manuales|Funcional|AP01|
-
+|[ESC005](ESC008)|HU12 Agregar  músicos a una  banda                 |Pruebas E2E manuales|Funcional|AP01|
 
 
 
