@@ -100,8 +100,7 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 |------------|---------|
 |AP01|Emulador Pixel 6 API 33 / Intel Core i7 - RAM 16GB - Disco SSD 1TB / Windows 10 Home Single Language 22 H2
 
-### Escenario de Pruebas
+### Resultado de pruebas
 
-|id |Funcionalidad|Técnica|Tipo|Ambiente de pruebas|
-|------------|---------|---------|---------|---------|
+[Resultado de pruebas] (https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/wiki/Resultado-pruebas)
 
