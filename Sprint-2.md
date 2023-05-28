@@ -106,4 +106,13 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 
 ### Micro optimizaciones
 
+## Optimización: Eliminación de recursos no utilizados.
+
+|Herramienta     | 
+|----------------|
+|Lint de Android |
+
+
+
+
 
