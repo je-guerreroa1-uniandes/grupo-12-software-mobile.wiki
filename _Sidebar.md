@@ -10,7 +10,6 @@
 - [Requerimientos](Requerimientos)
 - [Prototipo UX/UI](Prototipo-UX-UI)
 - [Estrategia de pruebas](Pruebas-exploratorias)
-- [Resultado de pruebas](Resultado-pruebas)
 - [Gráficas de velocidad](Resultado-sprint)
 ----------
 ## Historias de usuario
