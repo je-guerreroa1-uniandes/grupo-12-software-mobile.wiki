@@ -140,3 +140,27 @@ A continuación, encontrarás una lista de oportunidades para mejorar la accesib
 **Descripciones de elementos:** El texto hablado de este elemento en el que se puede hacer clic: "no marcado, juan perez" es idéntico al de otros 1 elementos.
 
 **Ajuste de texto:** Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+## **HU13 Crear premios**
+
+![image](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/111321588/ab1b8c6b-0760-4c77-aad4-58ffa23f7979)
+
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinyls g12. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+**Etiqueta del elemento:** Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
+
+**Contraste de la imagen:** La relación de contraste de la imagen es 2.16. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF9800. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+**Contraste del texto:** La relación de contraste del texto del elemento es 4.47. Esta cifra se basa en un color de primer plano estimado de #6E6E6E y un color de fondo estimado de #F0F0F0. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Contraste del texto:** La relación de contraste del texto del elemento es 4.47. Esta cifra se basa en un color de primer plano estimado de #6E6E6E y un color de fondo estimado de #F0F0F0. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Contraste del texto:** La relación de contraste del texto del elemento es 3.99. Esta cifra se basa en un color de primer plano estimado de #565656 y un color de fondo estimado de #BFBFBF. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Contraste del texto:** La relación de contraste del texto del elemento es 1.97. Esta cifra se basa en un color de primer plano estimado de #838383 y un color de fondo estimado de #555555. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Contraste del texto:** La relación de contraste del texto del elemento es 3.13. Esta cifra se basa en un color de primer plano estimado de #B0B0B0 y un color de fondo estimado de #5B5B5B. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4.50 o a un valor superior.
+
+**Ajuste de texto:** Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+
