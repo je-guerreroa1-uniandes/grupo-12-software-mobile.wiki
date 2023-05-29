@@ -163,4 +163,18 @@ A continuación, encontrarás una lista de oportunidades para mejorar la accesib
 
 **Ajuste de texto:** Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
 
+![image](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/111321588/74006ac2-d2d1-44a9-ac71-1065aa5b7761)
 
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de Vinyls g12. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+**Etiqueta del elemento:** Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
+
+**Ajuste de texto:**Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+**Ajuste de texto:** Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+**Ajuste de texto:** Te recomendamos que especifiques el tamaño del texto en píxeles escalados (sp).
+
+**Contraste de la imagen:** La relación de contraste de la imagen es 2.16. Esta relación se basa en un color de primer plano estimado de #FFFFFF y un color de fondo estimado de #FF9800. ¿Por qué no aumentas esta relación a 3.00 o a un valor superior?
+
+**Ajuste de texto:** Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
