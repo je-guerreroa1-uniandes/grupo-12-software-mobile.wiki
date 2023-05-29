@@ -105,6 +105,7 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 |id |Funcionalidad|Técnica|Tipo|Ambiente de pruebas|
 |------------|---------|---------|---------|---------|
 |[ESC008](ESC008)|HU12 Agregar  músicos a una  banda                 |Pruebas E2E manuales|Funcional|AP01|
+|[ESC009](ESC009)|HU13  Crear premios                                 |Pruebas E2E manuales|Funcional|AP01|
 
 ### Micro-optimizaciones
 
