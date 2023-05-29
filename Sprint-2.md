@@ -108,7 +108,7 @@ De acuerdo a cada actividad descrita en la siguiente tabla el integrante del equ
 
 |Herramienta     | 
 |----------------|
-|Sonar           |
+|Sonar Cloud     |
 
 Se ejecuto la herramienta de análisis estático del código para revisar las mejorar a realizar. 
 
