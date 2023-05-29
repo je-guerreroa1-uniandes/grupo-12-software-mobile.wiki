@@ -115,13 +115,22 @@ Se ejecuto la herramienta de análisis estático del código para revisar las me
 |6 |Code Smell |
 |----|--------------|
 
-
+Antes _**Albums **_
 ![Before_Sonar](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/08114e63-ede5-4786-bea3-7801e777e965)
 
 
 ## Optimización: Eliminación de recursos no utilizados.
 
-Se realiza eliminación imports no utilizados. 
+Se realiza eliminación imports no utilizados para el servicio de _**Albums **_al revisar la herramienta Sonor Cloud ya no se observan los Code smell correspondientes a _**Albums **_, se observan nuevos de banda debido al cargue de una nueva HU.
+
+Ejemplo eliminación de recurso no utilizado en _**Albums **_:
+![1 Ajuste](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/c07aa7b8-434b-495c-a01b-cb6add30a9fc)
+
+Resultado despues de la micro-optimización sobre _**Albums **_
+
+![After_MicroOptimizacion](https://github.com/je-guerreroa1-uniandes/grupo-12-software-mobile/assets/98714523/c2d592be-cf27-4528-a07c-4d8552ca4b4a)
+
+
 
 
 
